@@ -2,37 +2,20 @@
 
 # michaelrapoport.github.io
 
-**Personal GitHub Pages repository for Michael Rapoport (currently a minimal Jekyll configuration stub).**
+**Default GitHub Pages site hosting the categorized Public Projects Index for Michael Rapoport.**
 
-[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Jekyll%20Minimal-222222?logo=githubpages&logoColor=white)](_config.yml)
-[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors)](https://github.com/sponsors/michaelrapoport)
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa.svg)](https://github.com/sponsors/michaelrapoport)
 
-This repository is the starter configuration for **Michael Rapoport's Homepage** on GitHub Pages. It currently contains only `_config.yml`, which configures the `jekyll-theme-minimal` theme, site title, and project updates description—no custom HTML, CSS, posts, or build pipelines have been added yet.
+Live site: **[https://michaelrapoport.github.io/](https://michaelrapoport.github.io/)**
 
 ## What Makes It Different
 
-- **Minimal Zero-Boilerplate Pages Stub:** Relies directly on GitHub Pages' built-in `jekyll-theme-minimal` support via a 3-line `_config.yml`, avoiding unnecessary custom build tooling until content is added.
-
-## Key Capabilities
-
-- **Current Repository Contents:**
-  - `_config.yml`: Configures `theme: jekyll-theme-minimal`, `title: Michael Rapoports Homepage`, and `description: Bookmark this to keep an eye on my project updates`.
-- **Ready for Markdown Content:** Adding an `index.md` or `README.md` at the root enables immediate rendering via GitHub Pages.
-
-## Tech Stack
-
-- **Static Site Theme:** GitHub Pages + Jekyll (`jekyll-theme-minimal`)
-- **Configuration:** YAML (`_config.yml`)
+- **Zero-Build Static Index:** Serves a fast, self-contained `index.html` with `.nojekyll` directly via GitHub Pages on `main`.
+- **Category & Search Filtering:** Organizes all public repositories across 7 project categories (with an optional toggle for public forks) and live client-side search.
 
 ## Quick Start
 
-No build step is configured in this repository. GitHub Pages builds `_config.yml` automatically on push to `main`:
-
-```bash
-# Clone the repository to add site pages (e.g., index.md)
-git clone https://github.com/michaelrapoport/michaelrapoport.github.io.git
-cd michaelrapoport.github.io
-```
+Open `index.html` in any browser locally or visit [https://michaelrapoport.github.io/](https://michaelrapoport.github.io/).
 
 ## Support
 
@@ -48,4 +31,4 @@ cd michaelrapoport.github.io
 ## Author & License
 
 - **Author:** **Michael Rapoport** — michaelrapoport@gmail.com · https://github.com/michaelrapoport
-- **License:** All rights reserved — see repository for license status
+- **License:** All rights reserved — see repository for license status.
